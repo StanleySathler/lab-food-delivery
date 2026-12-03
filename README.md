@@ -12,8 +12,17 @@ See it live at: [https://lab-food-delivery.vercel.app/](https://lab-food-deliver
 
 ## Automations
 
-- Automated tests run on every PR and every push to 'main';
+- Every PR runs tests;
+- Every push to 'main' runs tests;
 - Every push to 'main' is automatically deployed to Vercel;
+
+## Writing tests
+
+We must test behavior, not implementation.
+
+- A test must render a component, interact with UI, then check rendered output.
+- Use React Testing Library to render and interact with UI.
+- Use MSW to mock network requests and API calls.
 
 ## Developing locally
 
